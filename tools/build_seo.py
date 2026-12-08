@@ -204,6 +204,7 @@ def build_article_pages(arts):
 
 # ---------- 3. 站頁注入 ----------
 PAGE_LD = {
+ "my-money.html": ("WebApplication", "我的收支紀錄：自訂分類、逐筆記帳，自動整理損益表與資產負債表，從生活學會計"),
  "learning-passbook.html": ("WebApplication", "學習存摺：自選三種學習方式，記錄行動、收穫與佐證"),
  "health-passbook.html": ("WebApplication", "健康存摺：吃、睡、動的一個月健康挑戰"),
  "relationship-passbook.html": ("WebApplication", "關係存摺：三位好朋友的合照與關係，預覽後截圖上傳"),
@@ -293,7 +294,7 @@ def build_sitemap(arts):
     rows = []
     def add(loc, lastmod, freq, pri): rows.append(f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod}</lastmod>\n    <changefreq>{freq}</changefreq>\n    <priority>{pri}</priority>\n  </url>")
     add(SITE+"/", TODAY, "weekly", "1.0")
-    for f in ["about.html","articles.html","npo-finance.html","news.html","college-learning-map.html","accounting-learning-map.html","cert-library.html","learning-style-quiz.html","five-passbooks.html","health-passbook.html","learning-passbook.html","relationship-passbook.html","commitment-passbook.html","connection-passbook.html","carbon-goro.html","sustainability-transformation-map.html","sustainability-learning-map.html","ai-learning-map.html","books.html","s2-workshop.html","history-tree.html"]:
+    for f in ["my-money.html","about.html","articles.html","npo-finance.html","news.html","college-learning-map.html","accounting-learning-map.html","cert-library.html","learning-style-quiz.html","five-passbooks.html","health-passbook.html","learning-passbook.html","relationship-passbook.html","commitment-passbook.html","connection-passbook.html","carbon-goro.html","sustainability-transformation-map.html","sustainability-learning-map.html","ai-learning-map.html","books.html","s2-workshop.html","history-tree.html"]:
         lm = git_lastmod(f) or datetime.date.fromtimestamp(os.path.getmtime(f)).isoformat()
         add(f"{SITE}/{f}", lm, "weekly" if f in ("articles.html","npo-finance.html","news.html") else "monthly", "0.8")
     add(f"{SITE}/p/index.html", TODAY, "weekly", "0.7")
@@ -331,7 +332,7 @@ def build_llms(arts):
     lines = [f"# {BRAND}（Dr. Peipei）", "",
       f"> 劉沂佩（佩佩老師）的個人網站。靜宜大學會計學系教授、國立臺北大學會計學博士；全球永續雙軌教育學會理事長、台灣舞弊防治與鑑識協會理事。主題：永續會計、ESG、IFRS S1／S2、SASB、GRI、永續報告書、內部控制、碳盤查與碳足跡（ISO 14064-1、ISO 14067、CBAM）、非營利組織（NPO）財務、會計教育與大學生學習方法。口號：會計救地球 Accounting Can Save the Earth。語言：繁體中文（台灣）。", "",
       "## 作者與聯絡", f"- 作者：劉沂佩（Liu Yipei），別名佩佩老師、Dr. Peipei。介紹頁：{SITE}/about.html", "- 聯絡：lyipei@gmail.com；Facebook 粉絲頁「佩佩老師的會計魔法教室」", "- 服務：企業與公部門 ESG 課程與演講、永續報告書評估編撰與查核輔導、內控制度建置與上市櫃輔導、財務預測與 TCFD、碳管理、NPO 財務培力", "",
-      "## 主要頁面", f"- 首頁：{SITE}/", f"- 關於佩佩（含常見問題）：{SITE}/about.html", f"- 觀點文章（生活對話、會計知識、永續 ESG，{n['fb']} 篇）：{SITE}/articles.html",
+      "## 主要頁面", f"- 我的收支紀錄（人人可用的會計自學工具）：{SITE}/my-money.html", f"- 首頁：{SITE}/", f"- 關於佩佩（含常見問題）：{SITE}/about.html", f"- 觀點文章（生活對話、會計知識、永續 ESG，{n['fb']} 篇）：{SITE}/articles.html",
       f"- NPO 財務教室（{n['npo']} 篇，每週一更新）：{SITE}/npo-finance.html", f"- 永續新知（{n['news']} 篇，每週二更新）：{SITE}/news.html",
       f"- 大學生的學習地圖（3＋2＋5）：{SITE}/college-learning-map.html", f"- 會計人的學習地圖：{SITE}/accounting-learning-map.html", f"- 永續人的學習地圖（5＋2＋1）：{SITE}/sustainability-learning-map.html", f"- AI 人的學習地圖（5＋4＋1）：{SITE}/ai-learning-map.html", f"- 學習風格小測驗：{SITE}/learning-style-quiz.html", f"- 證照圖書館：{SITE}/cert-library.html",
       f"- 我的五大存摺：{SITE}/five-passbooks.html", f"- 學習存摺：{SITE}/learning-passbook.html", f"- 關係存摺：{SITE}/relationship-passbook.html", f"- 承諾存摺：{SITE}/commitment-passbook.html", f"- 連結存摺：{SITE}/connection-passbook.html", f"- 碳五郎 GHG Protocol 學習系統：{SITE}/carbon-goro.html", f"- 永續轉型地圖（線性到循環、轉型人才、永續資訊揭露與確信）：{SITE}/sustainability-transformation-map.html", f"- 著作《永續方程式：認識 ESG》：{SITE}/books.html",

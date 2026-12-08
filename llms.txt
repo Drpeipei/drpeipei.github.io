@@ -8,6 +8,7 @@
 - 服務：企業與公部門 ESG 課程與演講、永續報告書評估編撰與查核輔導、內控制度建置與上市櫃輔導、財務預測與 TCFD、碳管理、NPO 財務培力
 
 ## 主要頁面
+- 我的收支紀錄（人人可用的會計自學工具）：https://drpeipei.com/my-money.html
 - 首頁：https://drpeipei.com/
 - 關於佩佩（含常見問題）：https://drpeipei.com/about.html
 - 觀點文章（生活對話、會計知識、永續 ESG，540 篇）：https://drpeipei.com/articles.html
