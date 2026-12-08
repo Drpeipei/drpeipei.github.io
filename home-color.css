@@ -87,3 +87,13 @@ body.pp-site[data-page=index]{
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px;padding-top:36px;padding-bottom:56px}.hero-art{width:min(70%,260px);order:-1}}
 @media(max-width:700px){.home-hero h1{font-size:38px}.home-hero .home-tagline{font-size:16px}.btn-solid,.btn-ghost{padding:11px 18px;font-size:14px}.stats{margin-top:-28px}.stats a{padding:16px 10px}.about-photo{width:104px;height:104px}}
 @media(prefers-reduced-motion:reduce){.pp-site[data-page=index] *{transition:none!important}}
+
+/* 學習資源入口，2026-12-08。 */
+.pp-site[data-page=index] .btn-money{background:#fff;color:#174a82;border-color:#fff}
+.pp-site[data-page=index] .btn-money:hover{background:#eaf3ff}
+.pp-site[data-page=index] .resource-card.money-feature{grid-column:1/-1;background:#174a82;color:#fff;border:3px solid #2e78bd;padding:28px 30px}
+.pp-site[data-page=index] .money-feature h3{color:#fff;font-size:28px;margin:10px 0}
+.pp-site[data-page=index] .money-feature p{color:#eef6ff;max-width:58ch}
+.pp-site[data-page=index] .money-feature .eyebrow{background:#eaf3ff;color:#174a82}
+.pp-site[data-page=index] .money-feature .text-link{display:inline-block;background:#fff;color:#174a82;border:0;border-radius:8px;padding:10px 18px;margin-top:8px}
+@media(max-width:700px){.pp-site[data-page=index] .resource-card.money-feature{padding:22px 20px}.pp-site[data-page=index] .money-feature h3{font-size:25px}}

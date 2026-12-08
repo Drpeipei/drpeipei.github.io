@@ -175,3 +175,9 @@ body.pp-site .page-hero .btn-dark:hover{background:var(--pp-spark-dark);border-c
 
 /* Dropdown groups, 2026-11-19. */
 .pp-shell .dropdown .dd-label{display:block;margin-top:6px;padding:8px 12px 2px;border-top:1px solid #e6ebe5;font-size:12px;font-weight:700;letter-spacing:1px;color:#806b42}
+
+/* 學習資源選單，2026-12-08。 */
+.pp-shell .dropdown{max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
+.pp-shell .dropdown a.dd-featured{margin:4px 0 8px;background:#eaf3ff;color:#174a82;border-left:4px solid #245a91;border-radius:4px;font-weight:700}
+.pp-shell .dropdown a.dd-featured:hover{background:#d9eaff}
+@media(max-width:1100px){.pp-shell .dropdown{max-height:none;overflow:visible}}
